@@ -1,0 +1,33 @@
+{
+  "data": {
+    "Le Monde RSS": 21,
+    "https://www.lemonde.fr/rss/une.xml": 5,
+    "https://www.france24.com/fr/rss": 7,
+    "https://www.rfi.fr/fr/rss": 6,
+    "Le Monde": 117,
+    "France 24 FR": 123,
+    "RFI FR": 104,
+    "Libération": 217,
+    "L'Express": 310,
+    "L'Obs": 637,
+    "BFM TV": 261,
+    "La Croix": 201,
+    "Europe 1": 207,
+    "Blog du Modérateur": 83,
+    "Siècle Digital": 60,
+    "Frenchweb": 156,
+    "ZDNet FR": 165,
+    "01net": 113,
+    "Numerama": 145,
+    "Presse Citron": 104,
+    "Silicon FR": 119,
+    "Journal du Net": 186,
+    "BFM Business": 106,
+    "Capital": 55,
+    "Challenges": 176,
+    "Forbes FR": 16,
+    "Webmarketing & Com": 169,
+    "Le Big Data": 42,
+    "Actuia": 15
+  }
+}
